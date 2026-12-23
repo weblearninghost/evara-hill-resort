@@ -199,9 +199,11 @@ section {
   align-items: center;
 
   color: var(--white);
-
   background:
-    url("https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=2200&q=90") center / cover no-repeat;
+      url("src/assets/images/hero/Evaraa-Hero-Background.jpeg") center / cover no-repeat;
+
+  /* background:
+    url("https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=2200&q=90") center / cover no-repeat; */
 }
 
 .hero::before {
