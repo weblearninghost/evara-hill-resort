@@ -1,9 +1,13 @@
+//import roo from '../assets/images/rooms/room-view1.jpeg';
+import room1 from '../assets/images/rooms/room-view1.jpeg';
+
 const rooms = [
   {
     name: 'Comfort in Every Corner',
     description:
       'A beautifully designed room offering comfort, warmth, and peaceful surroundings.',
-    image: '../src/assets/images/rooms/room-view1.jpeg',
+    image: room1,
+    //'../assets/images/rooms/room-view1.jpeg',
     //'https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1200&q=85',
     tag: 'Comfort',
   },
