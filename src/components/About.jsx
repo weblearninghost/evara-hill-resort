@@ -1,10 +1,12 @@
+import resort1 from '../assets/images/about/resort-view.jpeg';
 const About = () => {
   return (
     <section id="about" className="about-section">
       <div className="about-container">
         <div className="about-image">
           <img
-            src="src/assets/images/about/resort-view.jpeg"
+            src={resort1}
+            //src="src/assets/images/about/resort-view.jpeg"
             //src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1200&q=85"
             alt="Luxury resort surrounded by nature"
           />

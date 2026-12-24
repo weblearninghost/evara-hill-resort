@@ -1,5 +1,6 @@
-//import roo from '../assets/images/rooms/room-view1.jpeg';
 import room1 from '../assets/images/rooms/room-view1.jpeg';
+import room2 from '../assets/images/rooms/room-view2.jpeg';
+import room3 from '../assets/images/rooms/room-view3.jpeg';
 
 const rooms = [
   {
@@ -15,7 +16,8 @@ const rooms = [
     name: 'Rest. Relax. Repeat.',
     description:
       'An elevated stay with spacious interiors, refined details, and beautiful views.',
-    image: '../src/assets/images/rooms/room-view2.jpeg',
+    image: room2,
+    //'../src/assets/images/rooms/room-view2.jpeg',
     //'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=85',
     tag: 'Premium',
   },
@@ -23,7 +25,8 @@ const rooms = [
     name: 'Family Suite',
     description:
       'A spacious retreat created for families and groups to relax and spend time together.',
-    image: '../src/assets/images/rooms/room-view3.jpeg',
+    image: room3,
+    //'../src/assets/images/rooms/room-view3.jpeg',
     //'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=85',
     tag: 'Family',
   },
